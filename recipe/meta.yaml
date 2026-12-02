@@ -1,5 +1,5 @@
 {% set name = "htgettoken" %}
-{% set version = "2.6" %}
+{% set version = "2.7" %}
 
 package:
   name: {{ name|lower }}
@@ -7,12 +7,12 @@ package:
 
 source:
   url: https://github.com/fermitools/htgettoken/archive/v{{ version }}.tar.gz
-  sha256: d553d40b8b1ad794d4fa36e4a88e4c6343f12bc4498b3143d297d1c60d1877b4
+  sha256: 5e8470fbfac9b69ecb7a4df24a9ca513e350ceaa8963290228d22b537057036f
 
 build:
   entry_points:
     - htgettoken = htgettoken:main
-  number: 1
+  number: 0
   noarch: python
 
 requirements:
